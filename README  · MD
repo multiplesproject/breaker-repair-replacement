@@ -1,0 +1,13 @@
+# Circuit Breaker Repair & Replacement Los Angeles
+
+Luxury, animated landing page targeting the keyword **"circuit breaker repair"**.
+
+## Files
+- `index.html` – main page (1000+ word SEO article, responsive images with ALT text, amber/navy premium theme, scroll animations)
+- `robots.txt` – allows all crawlers and points to the sitemap
+- `sitemap.xml` – sitemap for https://readyelectriclaelectrician.com/
+- `README.md` – this file
+
+## Deployment
+Upload all files to the website root so they are reachable at `/index.html`, `/robots.txt` and `/sitemap.xml`.
+Submit `https://readyelectriclaelectrician.com/sitemap.xml` in Google Search Console.
